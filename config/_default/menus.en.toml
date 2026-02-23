@@ -1,0 +1,17 @@
+
+[[main]]
+  name = 'About'
+  pageRef = '/about'
+  weight = 10
+
+[[main]]
+  name = 'News'
+  pageRef = '/news'
+  weight = 20
+
+[[main]]
+  name = 'Events'
+  pageRef = '/events'
+  weight = 30
+
+
