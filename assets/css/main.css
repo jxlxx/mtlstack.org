@@ -200,14 +200,16 @@ nav li {
   display: inline
 }
 
-section {
+section,
+.term {
   border: var(--color-default) 2px solid;
 
   margin: 20px;
   padding: 10px;
 }
 
-section:hover {
+section:hover,
+.term:hover {
   border-color: var(--color-link);
   border-style: dashed;
 
@@ -220,4 +222,12 @@ section:hover {
   section {
     border-width: 1px;
   }
+}
+
+ul {
+  padding-left: 0;
+}
+
+.pagination {
+  text-align: center;
 }

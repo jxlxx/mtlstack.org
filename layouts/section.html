@@ -2,7 +2,10 @@
 
 <h2>{{ .Title }}</h2>
 {{ .Content }}
-{{ range .Pages }}
+
+{{ $p := .Paginate (where .Pages "Type" "news") }}
+
+{{ range $p.Pages }}
 <section>
   <h3> > <a href="{{ .RelPermalink }}">{{ .LinkTitle }}</a></h3>
 
@@ -14,6 +17,9 @@
 </section>
 {{ end }}
 
+{{ if gt .Paginator.TotalPages 1 }}
+  {{ partial "paginator.html" . }}
+{{ end }}
 
 {{ end }}
 
