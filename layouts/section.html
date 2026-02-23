@@ -3,7 +3,7 @@
 <h2>{{ .Title }}</h2>
 {{ .Content }}
 
-{{ $p := .Paginate (where .Pages "Type" "news") }}
+{{ $p := .Paginate .Pages }}
 
 {{ range $p.Pages }}
 <section>
