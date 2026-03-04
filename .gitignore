@@ -3,3 +3,5 @@
 .hugo*
 public
 resources
+!/content/en/resources
+!/content/fr/resources

@@ -1,6 +1,5 @@
 {{ define "main" }}
 
-<h2>{{ .Title }}</h2>
 {{ .Content }}
 
 {{ $p := .Paginate .Pages.ByDate.Reverse }}
@@ -11,11 +10,12 @@
 
   {{ $dateMachine := .Date | time.Format "2006-01-02T15:04:05-07:00" }}
   {{ $dateHuman := .Date | time.Format ":date_long" }}
-  <time datetime="{{ $dateMachine }}">{{ $dateHuman }}</time>
+  Datetime: <time datetime="{{ $dateMachine }}">{{ $dateHuman }}</time>
+  <br />
+  Location: {{ .Params.Location }}
 
   {{ .Summary }}
   
-  Location: {{ .Params.Location }}
 </section>
 {{ end }}
 

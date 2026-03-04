@@ -15,12 +15,12 @@
 {{- end }}
 {{- end }}
 
-<li>
+<li> >
   <a
   {{- range $k, $v :=$attrs }}
   {{- with $v }} {{ printf " %s=%q" $k $v | safeHTMLAttr }} {{- end }}
   {{- end }}
-  >{{ $name }}</a>
+  > {{ $name }}</a>
 
   {{- with .Children }}
   <ul>

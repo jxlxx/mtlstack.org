@@ -94,7 +94,12 @@ main {
 }
 
 header nav {
-  font-size: 2em;
+  font-size: 1.5em;
+  display: block;
+}
+
+header nav li {
+  display: block;
 }
 
 @media (min-width: 1200px) {
@@ -107,8 +112,7 @@ header nav {
   }
 
   header nav {
-
-    font-size: 1.5em;
+    font-size: 1em;
   }
 
   header nav li {
@@ -160,12 +164,12 @@ a:hover {
 }
 
 
-header nav a:visited {
+nav a:visited {
   color: var(--color-link);
   text-decoration: none;
 }
 
-header nav a:hover {
+nav a:hover {
   /* color: var(--color-hover); */
   text-shadow: 2px 2px var(--color-hover);
 }
@@ -191,9 +195,11 @@ footer {
 }
 
 nav li {
+  color: var(--color);
   font-family: var(--font-header);
   text-transform: uppercase;
   list-style: none;
+  margin-right: 7px;
 }
 
 .terms ul * {
@@ -204,19 +210,19 @@ section,
 .term {
   border: var(--color-default) 2px solid;
 
-  margin: 20px;
-  padding: 10px;
+  margin: 20px 0px 20px 0px;
+  padding: 5px 10px;
 }
 
 section:hover,
 .term:hover {
   border-color: var(--color-link);
   border-style: dashed;
-
-  margin: 20px;
-  padding: 10px;
 }
 
+h3 {
+  margin: 0;
+}
 
 @media (prefers-color-scheme: dark) {
   section {

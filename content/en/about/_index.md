@@ -6,8 +6,37 @@ draft = false
 
 
 
-### Design
+### WHO ARE WE
 
+MTL Stack is a collective of tech critical citizens who care about digitial
+socveriegnty etc
+
+Place for tech worker to talk
+
+workshop to teach nayone who is interested how to self host our join small self
+hosting groups
+
+talks about tech cirtialcal stuff
+
+
+
+fun :) nothing is incompatable with the joy of living
+
+
+
+### Goals
+
+### Values
+
+
+<br/>
+<br/>
+<br/>
+
+
+### Site Design
+
+#### Font
 
 The gorgeous font we are using is called **Velvelyne**.
 

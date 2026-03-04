@@ -12,8 +12,8 @@ Renders a menu for the given menu ID.
 
 {{- with index site.Menus $menuID }}
 <nav>
-  <ul>
+  <li>
     {{- partial "menu/walk.html.tmpl" (dict "page" $page "menuEntries" .) }}
-  </ul>
+  </li>
 </nav>
 {{- end }}

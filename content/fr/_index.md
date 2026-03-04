@@ -5,3 +5,15 @@ draft = false
 +++
 
 french
+
+
+bienvenue :)
+
+
+<style>
+ .pink {
+   color: hotpink 
+ }
+</style>
+
+<b class="pink" style="font-family: Comic Relief"> BOLD </b>

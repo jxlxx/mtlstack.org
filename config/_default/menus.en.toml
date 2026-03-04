@@ -5,13 +5,17 @@
   weight = 10
 
 [[main]]
-  name = 'News'
-  pageRef = '/news'
+  name = 'Resources'
+  pageRef = '/resources'
   weight = 20
+
+[[main]]
+  name = 'Community Announcements'
+  pageRef = '/news'
+  weight = 30
 
 [[main]]
   name = 'Events'
   pageRef = '/events'
-  weight = 30
-
+  weight = 40
 
